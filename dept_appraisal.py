@@ -72,7 +72,7 @@ with st.sidebar:
 # Title
 # =============================
 st.markdown(
-    f"<h2 style='text-align:center;'>2025 Q1 DEPARTMENTAL APPRAISAL DASHBOARD</h2>"
+    f"<h2 style='text-align:center;'>NASIDA DEPARTMENTAL APPRAISAL DASHBOARD</h2>"
     "<p style='text-align:center; color:gray;'>How the various units in the agency performed</p>",
     unsafe_allow_html=True
 )
@@ -143,3 +143,19 @@ col8.plotly_chart(fig_ongoing, use_container_width=True)
 col9.plotly_chart(fig_stalled, use_container_width=True)
 col10.plotly_chart(fig_rank, use_container_width=True)
 col11.plotly_chart(fig_category, use_container_width=True)
+
+# footer
+st.markdown(
+    """<p style='text-align:center; color:gray;'>🖥️ <em> Departmental Appraisal Dashboard  
+Developed during my tenure at NASIDA  
+Powered by Gabriel Simeon (Data Analyst & Developer)</em>
+<br>📧 Email:<em>gabrielsimeon443@gmail.com</em> 
+</p>""",
+    unsafe_allow_html=True
+)
+# =============================
+# End of the Streamlit App
+# =============================
+# This is the end of the Streamlit app for the NASIDA Departmental Appraisal Dashboard.
+# You can run this app using the command: streamlit run dept_appraisal.py
+
